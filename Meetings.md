@@ -1,0 +1,5 @@
+The purpose of this page is to link out to notes from each meeting. This will help future contributors catch up on and understand project context.
+
+## Notes
+
+[2018-01-23 Hacknight](https://hackmd.io/s/SJZsjLSHG#)
