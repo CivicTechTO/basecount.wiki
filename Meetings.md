@@ -2,5 +2,5 @@ The purpose of this page is to link out to notes from each meeting. This will he
 
 ## Notes
 
-[2018-01-23 Hacknight](https://hackmd.io/s/SJZsjLSHG#)
-[2018-01-30 Hacknight](https://hackmd.io/s/Sk2U75RHf)
+- [2018-01-23 Hacknight](https://hackmd.io/s/SJZsjLSHG#)
+- [2018-01-30 Hacknight](https://hackmd.io/s/Sk2U75RHf)
