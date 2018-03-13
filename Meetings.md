@@ -1,6 +1,6 @@
 The purpose of this page is to link out to notes from each meeting. This will help future contributors catch up on and understand project context.
 
-## How to run a shelter map meeting
+## How to Run a Shelter Map Meeting
 
 Each of our weekly meetings should follow the format:
 
@@ -10,7 +10,7 @@ Each of our weekly meetings should follow the format:
 4. Open discussion for idea generation and plan definition. The note-taker should record any important discussion points or action items.
 5. At about 8:45pm, the note-taker should close off the meeting by re-iterating any action items for the week.
 
-## Notes
+## Previous Meeting Notes
 
 - [2018-01-23 Hacknight](https://hackmd.io/s/SJZsjLSHG)
 - [2018-01-30 Hacknight](https://hackmd.io/s/Sk2U75RHf)
