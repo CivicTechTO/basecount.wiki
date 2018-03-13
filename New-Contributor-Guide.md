@@ -9,3 +9,13 @@ Thanks for wanting to help out! We are a group of concerned citizens with a vari
 Initially started as a simple map with dummy data, the Civic Tech Toronto community adopted this effort and took a step back to analyze the goals of the project. We discovered we didn't know enough to suggest solutions, so we began with stakeholder definition.
 
 We've moved on to in-person interviews, as we're looking to learn from those working in the shelter system, who may have pains associated with the technical tools they have at their disposal.
+
+# How we communicate
+
+Each week we have meetings with [recorded notes](https://github.com/CivicTechTO/toronto-shelter-map/wiki/Meetings). Throughout the week, we speak on the [CivicTechTO slack organization](http://civictechto-slack-invite.herokuapp.com/) on the #shelter-map channel.
+
+# What to know before you contribute
+
+Please take some time to review these materials, as they will help you understand the problems we're looking to solve:
+* [**Definitions**](https://github.com/CivicTechTO/toronto-shelter-map/wiki/Definitions) Important terms and their meanings for working in the shelter space
+* [**Meeting Information**](https://github.com/CivicTechTO/toronto-shelter-map/wiki/Meetings) How to run a CivicTechTO meeting, and our meeting notes
