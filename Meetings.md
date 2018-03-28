@@ -20,3 +20,4 @@ Each of our weekly meetings should follow the format:
 - [2018-02-27 Hacknight](https://hackmd.io/s/HJ3z78P_f)
 - [2018-03-06 Hacknight](https://hackmd.io/s/HJvqSTn_f)
 - [2018-03-20 Hacknight](https://hackmd.io/s/S1uhnQk9f)
+- [2018-03-27 Hacknight](https://hackmd.io/s/rkzt_DO9M)
