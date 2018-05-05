@@ -28,9 +28,9 @@ Each of our weekly meetings should follow the format:
 
 ## Design Sprint Notes
 - [2018-04-21 Design Sprint 1](https://docs.google.com/document/d/1Qc5C0QXnoTeXDn2fa0MfbTmztENrn_LN0QuW9X6T-xs/edit#heading=h.a03pm38luyvy)
-- [2018-04-21 **Design Sprint 1 Summary**](https://docs.google.com/presentation/d/1wwQccKqqtBZJ8EWVtE4GEiSKfqCARz7ZWOo2HxK_OUE/edit#slide=id.g3919cd9481_0_22)
-
+- [2018-04-21 Design Sprint 1 Summary](https://docs.google.com/presentation/d/1wwQccKqqtBZJ8EWVtE4GEiSKfqCARz7ZWOo2HxK_OUE/edit#slide=id.g3919cd9481_0_22)
+---
 - [2018-04-28 Design Sprint 2](https://docs.google.com/document/d/1BjKatcuDswRPduJQVMS3KOTBG64dodWHF9qDLNjTuLk/edit)
 - [2018-04-28 Design Sprint 2 Solution Sketches](https://docs.google.com/presentation/d/1lnFKIVHco2OrapRHSwMv5Y162LgblXw0fmrQj6mK8to/edit#slide=id.p)
-
+---
 - [2018-05-05 Design Sprint 3](https://hackmd.io/tkjWEzhCSM-DWTWa45mzGw#)
