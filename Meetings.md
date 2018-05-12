@@ -35,3 +35,5 @@ Each of our weekly meetings should follow the format:
 - [2018-04-28 Design Sprint 2 Solution Sketches](https://docs.google.com/presentation/d/1lnFKIVHco2OrapRHSwMv5Y162LgblXw0fmrQj6mK8to/edit#slide=id.p)
 ---
 - [2018-05-05 Design Sprint 3](https://hackmd.io/tkjWEzhCSM-DWTWa45mzGw#)
+---
+- [2018-05-12 Design Sprint 4](https://hackmd.io/fCUGb2jdQR-exgE2mMPkIA#)
