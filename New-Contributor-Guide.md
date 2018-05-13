@@ -17,5 +17,6 @@ Each week we have meetings with [recorded notes](https://github.com/CivicTechTO/
 # What to know before you contribute
 
 Please take some time to review these materials, as they will help you understand the problems we're looking to solve:
+* [**Shelter Introduction**](https://docs.google.com/document/d/1YIFkN0suL0RgF-Fg9wnegWPkB0pzTieHE21XaJZz3Rg/edit#heading=h.76x150afrza2) An introduction to the Toronto Shelter system.
 * [**Definitions**](https://github.com/CivicTechTO/toronto-shelter-map/wiki/Definitions) Important terms and their meanings for working in the shelter space
 * [**Meeting Information**](https://github.com/CivicTechTO/toronto-shelter-map/wiki/Meetings) How to run a CivicTechTO meeting, and our meeting notes
