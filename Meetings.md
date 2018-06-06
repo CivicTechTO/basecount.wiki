@@ -28,6 +28,7 @@ Each of our weekly meetings should follow the format:
 - [2018-05-08 Hacknight](https://hackmd.io/s/By5tU6yAf)
 - [2018-05-15 Hacknight](https://hackmd.io/s/HyJLQHMJ7#)
 - [2018-05-22 Hacknight](https://hackmd.io/s/B1A_Xrzk7#)
+- [2018-06-05 Hacknight](https://hackmd.io/s/SkSx0p4lQ#)
 
 ## Design Sprint Notes
 - [2018-04-21 Design Sprint 1](https://docs.google.com/document/d/1Qc5C0QXnoTeXDn2fa0MfbTmztENrn_LN0QuW9X6T-xs/edit#heading=h.a03pm38luyvy)
